@@ -2,7 +2,7 @@ import random
 import telebot
 from telebot import types
 
-TOKEN = "7934526930:AAGMF-SMFKkBA2ZOaKLbn87Mk0TcOwUIHXs"
+TOKEN = "9283456745:AAHrSBGKFL_KxfPZTdcUO-N8YqS5w4IZdpU"
 bot = telebot.TeleBot(TOKEN)
 
 users = {}
